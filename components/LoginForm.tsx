@@ -27,7 +27,7 @@ export function LoginForm() {
   }
 
   return (
-    <form className="card" onSubmit={handleSubmit}>
+    <form className="card" onSubmit={handleSubmit} noValidate>
       <label htmlFor="email">Email</label>
       <input
         id="email"
